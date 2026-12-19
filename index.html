@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lal Saud — Software Developer &bull; AI Educator &bull; Technology Enthusiast</title>
+  <meta name="description" content="Software Developer | AI Educator — Passionate about technology, teaching &amp; innovation. Building, learning and sharing knowledge.">
+  <meta name="author" content="Lal Saud">
+  <meta name="theme-color" content="#080b0a" id="meta-theme-color">
+  <meta property="og:title" content="Lal Saud — Software Developer &bull; AI Educator &bull; Technology Enthusiast">
+  <meta property="og:description" content="Software Developer | AI Educator — Passionate about technology, teaching &amp; innovation. Building, learning and sharing knowledge.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <!-- The only external dependency: Google Fonts. Remove these three lines to use system fonts. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&amp;family=Geist+Mono:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+
+  <!-- Apply the saved theme (dark by default) before first paint so there is no flash. -->
+  <script>
+    (function () {
+      document.documentElement.classList.add('js');
+      var theme = 'dark';
+      try {
+        var saved = localStorage.getItem('portfolio-theme');
+        if (saved === 'light' || saved === 'dark') theme = saved;
+      } catch (error) {}
+      document.documentElement.dataset.theme = theme;
+    })();
+  </script>
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="data.js" defer></script>
+  <script src="script.js" defer></script>
+</head>
+<body id="top">
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <noscript>
+    <p class="noscript-note">JavaScript is off, so the projects and AI tests below can’t load. Please enable JavaScript to see them.</p>
+  </noscript>
+
+  <!-- Inline icon sprite: no icon font or third-party icon library needed. -->
+  <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="icon-terminal" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="16" rx="3"/><path d="m7 9 3 3-3 3M12.5 15h4.5"/></symbol>
+    <symbol id="icon-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="icon-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></symbol>
+    <symbol id="icon-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7"/></symbol>
+    <symbol id="icon-chevron-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+    <symbol id="icon-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+    <symbol id="icon-github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M12 .5C5.65.5.5 5.65.5 12c0 5.09 3.29 9.4 7.86 10.93.58.1.79-.25.79-.56 0-.28-.01-1.2-.02-2.18-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.68-1.28-1.68-1.04-.71.08-.7.08-.7 1.15.08 1.76 1.18 1.76 1.18 1.03 1.76 2.69 1.25 3.35.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.18-3.09-.12-.29-.51-1.46.11-3.05 0 0 .96-.31 3.15 1.18a10.9 10.9 0 0 1 5.73 0c2.19-1.49 3.15-1.18 3.15-1.18.62 1.59.23 2.76.11 3.05.73.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></symbol>
+    <symbol id="icon-linkedin" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.95v5.66H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.55V9h3.57v11.45Z"/></symbol>
+    <symbol id="icon-youtube" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81ZM9.55 15.57V8.43L15.82 12l-6.27 3.57Z"/></symbol>
+    <symbol id="icon-pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></symbol>
+    <symbol id="icon-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></symbol>
+    <symbol id="icon-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></symbol>
+    <symbol id="icon-sparkle" viewBox="0 0 24 24"><path d="m12 3 1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3ZM19 16l.8 2.2L22 19l-2.2.8L19 22l-.8-2.2L16 19l2.2-.8L19 16Z"/></symbol>
+    <symbol id="icon-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></symbol>
+    <symbol id="icon-check" viewBox="0 0 24 24"><path d="m5 12 4 4L19 6"/></symbol>
+    <symbol id="icon-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="icon-code" viewBox="0 0 24 24"><path d="m8 9-3 3 3 3M16 9l3 3-3 3M14 5l-4 14"/></symbol>
+    <symbol id="icon-expand" viewBox="0 0 24 24"><path d="M8 3H5a2 2 0 0 0-2 2v3M16 3h3a2 2 0 0 1 2 2v3M8 21H5a2 2 0 0 1-2-2v-3M16 21h3a2 2 0 0 0 2-2v-3"/></symbol>
+  </svg>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Lal Saud — back to top">
+        <span class="brand-mark" aria-hidden="true"><svg class="icon"><use href="#icon-terminal"></use></svg></span>
+        <span class="brand-text"><span data-profile="initials">LS</span><span class="brand-suffix" aria-hidden="true">:~$</span></span>
+      </a>
+
+      <div class="header-actions">
+        <button class="icon-button theme-toggle" id="theme-toggle" type="button" aria-label="Dark mode" aria-pressed="true" title="Switch to light theme">
+          <svg class="icon theme-icon theme-icon--sun" aria-hidden="true" focusable="false"><use href="#icon-sun"></use></svg>
+          <svg class="icon theme-icon theme-icon--moon" aria-hidden="true" focusable="false"><use href="#icon-moon"></use></svg>
+        </button>
+        <button class="icon-button menu-toggle" id="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="primary-nav">
+          <span class="menu-icon" aria-hidden="true"><span></span><span></span></span>
+        </button>
+      </div>
+
+      <nav class="site-nav" id="primary-nav" aria-label="Primary">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#about" aria-current="location"><span class="nav-index" aria-hidden="true">01</span>about</a></li>
+          <li><a class="nav-link" href="#projects"><span class="nav-index" aria-hidden="true">02</span>projects</a></li>
+          <li><a class="nav-link" href="#tests"><span class="nav-index" aria-hidden="true">03</span>ai tests</a></li>
+          <li><a class="nav-link" href="#contact"><span class="nav-index" aria-hidden="true">04</span>contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="scroll-progress" aria-hidden="true"><span id="scroll-progress-bar"></span></div>
+  </header>
+
+  <main id="main-content" tabindex="-1">
+    <!-- ============================================================
+         HERO / ABOUT
+         Headline, role, bio, links, location and photo come from the
+         profile object in data.js. The terminal at right is decorative
+         structure around real profile content.
+         ============================================================ -->
+    <section class="hero" id="about" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="hero-eyebrow">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span data-profile="availability">Available for select projects &amp; collaborations</span>
+          </p>
+
+          <p class="hero-command"><span class="command-path">~/about</span><span class="command-dollar" aria-hidden="true">$</span> whoami</p>
+
+          <h1 class="hero-title" id="hero-title">
+            <span class="hero-name-line">
+              <span class="hero-name" data-profile="name">Lal Saud</span><span class="hero-period" aria-hidden="true">.</span><span class="hero-cursor" aria-hidden="true"></span>
+            </span>
+            <span class="hero-role"><span class="role-prompt" aria-hidden="true">&gt;</span> <span data-profile="title">Software Developer &bull; AI Educator &bull; Technology Enthusiast</span></span>
+          </h1>
+
+          <p class="hero-bio" data-profile="bio">Software Developer | AI Educator<br>Passionate about technology, teaching &amp; innovation.<br>Building, learning and sharing knowledge.</p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">
+              View projects
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-right"></use></svg>
+            </a>
+            <a class="btn btn-secondary" href="#tests">
+              Run AI tests
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-terminal"></use></svg>
+            </a>
+          </div>
+
+          <div class="hero-meta">
+            <ul class="socials" aria-label="Social links">
+              <li data-social="github">
+                <a class="social-link" data-profile-link="github" href="https://github.com/lalusaud" target="_blank" rel="noopener noreferrer" aria-label="GitHub (opens in a new tab)">
+                  <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-github"></use></svg><span>github</span>
+                </a>
+              </li>
+              <li data-social="linkedin">
+                <a class="social-link" data-profile-link="linkedin" href="https://www.linkedin.com/in/lsaud/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (opens in a new tab)">
+                  <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-linkedin"></use></svg><span>linkedin</span>
+                </a>
+              </li>
+              <li data-social="youtube">
+                <a class="social-link" data-profile-link="youtube" href="https://www.youtube.com/@AIMadeSoSimple" target="_blank" rel="noopener noreferrer" aria-label="YouTube (opens in a new tab)">
+                  <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-youtube"></use></svg><span>youtube</span>
+                </a>
+              </li>
+            </ul>
+            <p class="hero-location">
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-pin"></use></svg>
+              <span>Based in <span data-profile="location">Kitchener, ON Canada</span></span>
+            </p>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="now-card terminal-window" role="group" aria-label="Quick profile summary">
+            <div class="window-bar" aria-hidden="true">
+              <span class="window-dots"><i></i><i></i><i></i></span>
+              <span class="window-title">agent — ~/portfolio</span>
+              <span class="window-meta">zsh</span>
+            </div>
+
+            <div class="terminal-body">
+              <div class="terminal-intro">
+                <figure class="portrait">
+                  <div class="portrait-frame">
+                    <!-- PHOTO: replace assets/profile.webp (or set profile.photo in data.js) to use another image. -->
+                    <img data-profile-photo src="assets/profile.webp" alt="Portrait of Lal Saud" width="1000" height="1053" fetchpriority="high">
+                  </div>
+                  <figcaption class="portrait-caption">
+                    <span class="portrait-file">profile.webp</span>
+                    <span class="portrait-online"><span class="status-dot" aria-hidden="true"></span>online</span>
+                  </figcaption>
+                </figure>
+
+                <div class="terminal-identity">
+                  <p class="term-line"><span class="term-prompt" aria-hidden="true">$</span> whoami</p>
+                  <p class="term-output term-output--name"><span data-profile="name">Lal Saud</span></p>
+                  <p class="term-line"><span class="term-prompt" aria-hidden="true">$</span> cat role.txt</p>
+                  <p class="term-output"><span data-profile="title">Software Developer &bull; AI Educator &bull; Technology Enthusiast</span></p>
+                </div>
+              </div>
+
+              <div class="terminal-section">
+                <p class="term-line"><span class="term-prompt" aria-hidden="true">$</span> cat now.txt</p>
+                <ul class="now-list" id="currently-list">
+                  <li>Designing accessible interfaces</li>
+                  <li>Benchmarking small language models</li>
+                  <li>Writing up what I learn</li>
+                </ul>
+              </div>
+
+              <div class="terminal-section">
+                <p class="term-line"><span class="term-prompt" aria-hidden="true">$</span> git status --short</p>
+                <p class="term-output term-output--status">
+                  <span class="status-dot" aria-hidden="true"></span>
+                  <span data-profile="availability">Available for select projects &amp; collaborations</span>
+                </p>
+              </div>
+
+              <p class="term-line term-line--last" aria-hidden="true"><span class="term-prompt">$</span> <span class="term-cursor"></span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Decorative skill ticker. Edit or delete this block freely. -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <div class="ticker-group">
+          <span class="ticker-item">--accessible-by-default</span>
+          <span class="ticker-item">--vanilla-javascript</span>
+          <span class="ticker-item">--ai-evals</span>
+          <span class="ticker-item">--open-source</span>
+          <span class="ticker-item">--always-shipping</span>
+        </div>
+        <div class="ticker-group">
+          <span class="ticker-item">--accessible-by-default</span>
+          <span class="ticker-item">--vanilla-javascript</span>
+          <span class="ticker-item">--ai-evals</span>
+          <span class="ticker-item">--open-source</span>
+          <span class="ticker-item">--always-shipping</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ============================================================
+         PROJECTS — rendered from window.PORTFOLIO.projects in data.js.
+         ============================================================ -->
+    <section class="projects section" id="projects" aria-labelledby="projects-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <div class="section-head-main">
+            <p class="section-kicker">
+              <span class="kicker-index">01</span>
+              <span class="kicker-path">~/work</span>
+              <span class="kicker-dollar" aria-hidden="true">$</span>
+              <span class="kicker-cmd">ls ./projects</span>
+            </p>
+            <h2 id="projects-title">Selected work<span class="heading-accent">.</span> <em>Built to be used.</em></h2>
+          </div>
+          <div class="section-aside">
+            <p>A small collection of things I’ve designed and built — from local-first tools to experiments in AI. Every project is a chance to learn something and make it useful.</p>
+            <a class="text-link" data-profile-link="github" href="https://github.com/lalusaud" target="_blank" rel="noopener noreferrer">
+              More on GitHub
+              <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-up-right"></use></svg>
+            </a>
+          </div>
+        </header>
+
+        <div class="projects-grid" id="projects-grid">
+          <p class="loading-note">$ loading projects…</p>
+        </div>
+        <noscript><p class="loading-note">Enable JavaScript to view the project grid.</p></noscript>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         AI MODEL TESTS — rendered from window.PORTFOLIO.tests.
+         Filter buttons are generated from the data, so new models and
+         categories appear automatically.
+         ============================================================ -->
+    <section class="tests section" id="tests" aria-labelledby="tests-title">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <div class="section-head-main">
+            <p class="section-kicker">
+              <span class="kicker-index">02</span>
+              <span class="kicker-path">~/ai-tests</span>
+              <span class="kicker-dollar" aria-hidden="true">$</span>
+              <span class="kicker-cmd">./run --all</span>
+            </p>
+            <h2 id="tests-title">I test models<span class="heading-accent">.</span> <em>Then I show my work.</em></h2>
+          </div>
+          <div class="section-aside">
+            <p>Small, repeatable experiments with real prompts and honest takeaways. Filter by model or category to see where each one earns its keep.</p>
+          </div>
+        </header>
+
+        <div class="filter-bar" id="filter-bar" data-reveal>
+          <div class="filters">
+            <div class="filter-group">
+              <span class="filter-label" id="model-filter-label">--model</span>
+              <div class="filter-chips" id="model-filters" role="group" aria-labelledby="model-filter-label"></div>
+            </div>
+            <div class="filter-group">
+              <span class="filter-label" id="category-filter-label">--category</span>
+              <div class="filter-chips" id="category-filters" role="group" aria-labelledby="category-filter-label"></div>
+            </div>
+          </div>
+          <div class="filter-meta">
+            <p class="filter-status" id="tests-status" role="status" aria-live="polite">Loading tests…</p>
+            <button class="text-button" id="clear-filters" type="button" hidden>Reset filters</button>
+          </div>
+        </div>
+
+        <div class="tests-grid" id="tests-grid">
+          <p class="loading-note">$ loading AI tests…</p>
+        </div>
+
+        <div class="empty-state" id="tests-empty" hidden>
+          <span class="empty-icon" aria-hidden="true"><svg class="icon"><use href="#icon-terminal"></use></svg></span>
+          <h3>No tests match those filters.</h3>
+          <p>Try another model or category — or reset the filters to see all experiments.</p>
+          <button class="btn btn-secondary btn-small" id="empty-reset" type="button">Reset filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CONTACT — uses a mailto: compose flow, so it needs no backend.
+         Replace profile.email in data.js to change where messages go.
+         ============================================================ -->
+    <section class="contact section" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-panel terminal-window" data-reveal>
+          <div class="window-bar contact-bar" aria-hidden="true">
+            <span class="window-dots"><i></i><i></i><i></i></span>
+            <span class="window-title">~/contact — compose</span>
+            <span class="window-meta">mail</span>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-copy">
+              <p class="section-kicker">
+                <span class="kicker-index">03</span>
+                <span class="kicker-path">~/contact</span>
+                <span class="kicker-dollar" aria-hidden="true">$</span>
+                <span class="kicker-cmd">./say-hello</span>
+              </p>
+              <h2 id="contact-title">Let’s build <em>something.</em></h2>
+              <p class="contact-lede">Have a project, an AI experiment, or a role in mind? Send a note and I’ll get back to you.</p>
+
+              <div class="contact-direct">
+                <a class="contact-email" data-profile-link="email" href="mailto:lalusaud+portfolio@gmail.com">
+                  <span data-profile="displayEmail">lalusaud@gmail.com</span>
+                  <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-up-right"></use></svg>
+                </a>
+                <button class="copy-email" id="copy-email" type="button" aria-label="Copy email address">
+                  <svg class="icon icon-copy" aria-hidden="true" focusable="false"><use href="#icon-copy"></use></svg>
+                  <svg class="icon icon-check" aria-hidden="true" focusable="false"><use href="#icon-check"></use></svg>
+                  <span class="copy-label copy-email-label">Copy</span>
+                </button>
+              </div>
+
+              <ul class="contact-facts">
+                <li>
+                  <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-pin"></use></svg>
+                  <span data-profile="location">Kitchener, ON Canada</span>
+                </li>
+                <li>
+                  <span class="status-dot" aria-hidden="true"></span>
+                  <span data-profile="availability">Available for select projects &amp; collaborations</span>
+                </li>
+              </ul>
+            </div>
+
+            <form class="contact-form" id="contact-form" action="mailto:lalusaud+portfolio@gmail.com" method="post" enctype="text/plain" novalidate>
+              <div class="form-head">
+                <h3>Send a quick note</h3>
+                <p>This opens your email app with everything filled in. Nothing is sent or stored by this site.</p>
+              </div>
+
+              <div class="form-field">
+                <label for="contact-name">Your name</label>
+                <input id="contact-name" name="name" type="text" autocomplete="name" required minlength="2" placeholder="Ada Lovelace">
+              </div>
+              <div class="form-field">
+                <label for="contact-email">Your email</label>
+                <input id="contact-email" name="email" type="email" autocomplete="email" required placeholder="ada@example.com">
+              </div>
+              <div class="form-field">
+                <label for="contact-message">What’s on your mind?</label>
+                <textarea id="contact-message" name="message" rows="4" required minlength="10" placeholder="A project, a question, or just a hello…"></textarea>
+              </div>
+
+              <button class="btn btn-primary btn-full" type="submit">
+                Open email draft
+                <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-right"></use></svg>
+              </button>
+              <p class="form-note" id="form-status" role="status" aria-live="polite">No backend needed — your email app does the sending.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-copy">© <span id="current-year">2026</span> <span data-profile="name">Lal Saud</span>. All rights reserved.</p>
+      <p class="footer-note">Hand-coded with HTML, CSS &amp; vanilla JavaScript.</p>
+      <a class="back-to-top" href="#top">Back to top <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-up"></use></svg></a>
+    </div>
+  </footer>
+
+  <div class="sr-only" id="live-region" role="status" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Screenshot lightbox. Filled and controlled by script.js. -->
+  <dialog class="lightbox" id="lightbox" aria-label="Screenshot viewer">
+    <div class="lightbox-shell">
+      <div class="lightbox-bar">
+        <span class="window-dots window-dots--mini" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="lightbox-count" id="lightbox-count">1 / 1</span>
+        <button class="lightbox-close" id="lightbox-close" type="button" aria-label="Close screenshot viewer">
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-x"></use></svg>
+        </button>
+      </div>
+      <figure class="lightbox-figure">
+        <img id="lightbox-image" src="assets/tests/ridgeline-claude-home.webp" alt="">
+        <figcaption class="lightbox-caption" id="lightbox-caption"></figcaption>
+      </figure>
+      <div class="lightbox-nav">
+        <button class="lightbox-arrow" id="lightbox-prev" type="button" aria-label="Previous screenshot">
+          <svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-chevron-left"></use></svg><span>Previous</span>
+        </button>
+        <button class="lightbox-arrow" id="lightbox-next" type="button" aria-label="Next screenshot">
+          <span>Next</span><svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-chevron-right"></use></svg>
+        </button>
+      </div>
+    </div>
+  </dialog>
+</body>
+</html>
