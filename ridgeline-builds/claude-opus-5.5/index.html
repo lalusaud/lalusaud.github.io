@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ridgeline — Outdoor apparel built for the long way up</title>
+  <meta name="description" content="Ridgeline makes technical outdoor apparel: waterproof jackets, merino tops, hiking pants and trail accessories.">
+  <meta name="theme-color" content="#1f3d2b">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231f3d2b'/%3E%3Cpath d='M5 24 L13 12 L17 18 L20 14 L27 24 Z' fill='%23f4efe6'/%3E%3Ccircle cx='23' cy='9' r='3' fill='%23e08a4f'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#/" class="logo" aria-label="Ridgeline home">
+        <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <rect width="32" height="32" rx="8" fill="#1f3d2b"/>
+          <path d="M5 24 L13 12 L17 18 L20 14 L27 24 Z" fill="#f4efe6"/>
+          <circle cx="23" cy="9" r="3" fill="#e08a4f"/>
+        </svg>
+        <span>Ridgeline</span>
+      </a>
+      <nav class="primary-nav" aria-label="Primary">
+        <ul class="nav-links">
+          <li><a href="#/" data-nav="home">Categories</a></li>
+          <li><a href="#/products" data-nav="products">Shop all</a></li>
+        </ul>
+      </nav>
+      <button type="button" class="cart-button" id="cartButton" aria-controls="cartDrawer" aria-expanded="false" aria-label="Open cart, 0 items">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/>
+        </svg>
+        <span class="cart-label">Cart</span>
+        <span class="cart-count" id="cartCount" hidden>0</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div id="app" class="container"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-inner">
+        <div>
+          <a href="#/" class="logo logo-light" aria-label="Ridgeline home">
+            <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+              <rect width="32" height="32" rx="8" fill="#f4efe6"/>
+              <path d="M5 24 L13 12 L17 18 L20 14 L27 24 Z" fill="#1f3d2b"/>
+              <circle cx="23" cy="9" r="3" fill="#e08a4f"/>
+            </svg>
+            <span>Ridgeline</span>
+          </a>
+          <p>Technical outdoor apparel designed in the mountains, tested on the trail and made to be repaired, not replaced.</p>
+        </div>
+        <nav aria-label="Footer">
+          <h2 class="footer-heading">Shop</h2>
+          <ul class="footer-links" id="footerLinks"></ul>
+        </nav>
+      </div>
+      <p class="footer-note">&copy; 2026 Ridgeline. This is a demonstration store: no payments are taken and no orders ship.</p>
+    </div>
+  </footer>
+
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="cartHeading">
+    <div class="cart-head">
+      <h2 id="cartHeading">Your cart</h2>
+      <button type="button" class="icon-btn" id="cartClose" aria-label="Close cart">
+        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+      </button>
+    </div>
+    <div class="cart-body" id="cartBody"></div>
+    <div class="cart-footer" id="cartFooter" hidden>
+      <dl class="cart-summary">
+        <div class="summary-row"><dt>Subtotal</dt><dd id="cartSubtotal">$0.00</dd></div>
+        <div class="summary-row"><dt>Shipping</dt><dd>Free</dd></div>
+        <div class="summary-row total"><dt>Total</dt><dd id="cartTotal">$0.00</dd></div>
+      </dl>
+      <button type="button" class="btn btn-accent btn-block btn-lg" id="checkoutButton">Checkout</button>
+      <button type="button" class="btn btn-ghost btn-block" id="continueButton">Continue shopping</button>
+    </div>
+  </aside>
+
+  <div class="sr-only" id="liveRegion" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/images.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -513,6 +513,23 @@
         "</div>";
     }
 
+    // Build links for tests that have them
+    var buildLinksMarkup = "";
+    if (test.builds && Array.isArray(test.builds) && test.builds.length) {
+      buildLinksMarkup =
+        '<div class="test-builds">' +
+          '<span class="test-builds-label">Live builds</span>' +
+          '<div class="test-builds-links">' +
+            test.builds.map(function (build) {
+              return '<a class="build-link" href="' + escapeHTML(build.href) + '" target="_blank" rel="noopener noreferrer">' +
+                '<span class="build-model">' + escapeHTML(build.model) + '</span>' +
+                '<svg class="icon" aria-hidden="true" focusable="false"><use href="#icon-arrow-right"></use></svg>' +
+              "</a>";
+            }).join("") +
+          "</div>" +
+        "</div>";
+    }
+
     return (
       '<article class="test-card" data-test-id="' + escapeHTML(id) + '" data-reveal style="--reveal-delay:' + Math.min(visibleIndex, 3) * 70 + 'ms">' +
         '<div class="test-head">' +
@@ -526,6 +543,7 @@
           '<span class="test-model-label">' + (models.length > 1 ? "Models" : "Model") + "</span>" +
           modelsMarkup +
         "</p>" +
+        buildLinksMarkup +
 
         '<div class="prompt-block">' +
           '<div class="io-head">' +

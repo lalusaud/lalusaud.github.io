@@ -147,7 +147,23 @@ window.PORTFOLIO = {
         "Deliverable: the full code, with a short note on the file structure and how to run it. State any assumptions you made."
       ].join("\n"),
       result: "All four models built a complete storefront that loads from file:// with no external requests. Claude Opus 5.5, DeepSeek V4.1 1214, Qwen4 35B FP8, and MiniMax M4 each passed a 22–23 point browser checklist covering four categories, category filters, both price sorts, color and gallery changes, size/quantity state, a two-product cart with quantity edits and removal, checkout, order confirmation, and cart persistence after reload; key views were also checked at 375px and 1280px.\n\nThe difference was in the craft. Claude and DeepSeek each ship 12 products with garment-shaped, color-aware illustrations; Claude requires a size and validates it, while DeepSeek preselects M, shows four gallery views, and adds a free-shipping meter. MiniMax M4 also ships 12 products with garment-shaped SVG illustrations and a free-shipping meter, and passed all 23 checks with 0 axe violations. Qwen's build is lighter at 10 products and uses color-block mountain artwork that makes color changes clear without depicting the garment; an axe audit also found white-on-orange button contrast at 3.72:1, versus 0 violations on the core views for the other three. Takeaway: the prompt reliably produces a working store across model sizes, but visual specificity, guardrails, and accessibility polish still separate the results.",
+      builds: [
+        { model: "Claude Opus 5.5", href: "ridgeline-builds/claude-opus-5.5/index.html" },
+        { model: "DeepSeek V4.1 1214", href: "ridgeline-builds/deepseek-v4.1-1214/index.html" },
+        { model: "Qwen4 35B FP8", href: "ridgeline-builds/qwen4-35b-fp8/index.html" },
+        { model: "MiniMax M4", href: "ridgeline-builds/minimax-m4/index.html" }
+      ],
       screenshots: [
+        {
+          src: "assets/tests/ridgeline-landing-compare.webp",
+          alt: "2x2 grid comparing the landing pages of all four Ridgeline builds: Claude Opus 5.5 (top-left), DeepSeek V4.1 1214 (top-right), Qwen4 35B FP8 (bottom-left), and MiniMax M4 (bottom-right).",
+          caption: "Landing pages side by side — all four models at 1280px."
+        },
+        {
+          src: "assets/tests/ridgeline-cart-compare.webp",
+          alt: "2x2 grid comparing the cart drawers of all four Ridgeline builds: Claude Opus 5.5 (top-left), DeepSeek V4.1 1214 (top-right), Qwen4 35B FP8 (bottom-left), and MiniMax M4 (bottom-right).",
+          caption: "Cart drawers side by side — all four models at 1280px."
+        },
         {
           src: "assets/tests/ridgeline-claude-home.webp",
           alt: "Claude Opus 5.5 Ridgeline landing page with a dark green hero panel, mountain illustration, and the start of the category grid.",
