@@ -160,49 +160,14 @@ window.PORTFOLIO = {
           caption: "Landing pages side by side — all four models at 1280px."
         },
         {
+          src: "assets/tests/ridgeline-products-compare.webp",
+          alt: "2x2 grid comparing the products pages of all four Ridgeline builds: Claude Opus 5.5 (top-left), DeepSeek V4.1 1214 (top-right), Qwen4 35B FP8 (bottom-left), and MiniMax M4 (bottom-right).",
+          caption: "Products pages side by side — all four models at 1280px."
+        },
+        {
           src: "assets/tests/ridgeline-cart-compare.webp",
           alt: "2x2 grid comparing the cart drawers of all four Ridgeline builds: Claude Opus 5.5 (top-left), DeepSeek V4.1 1214 (top-right), Qwen4 35B FP8 (bottom-left), and MiniMax M4 (bottom-right).",
           caption: "Cart drawers side by side — all four models at 1280px."
-        },
-        {
-          src: "assets/tests/ridgeline-claude-home.webp",
-          alt: "Claude Opus 5.5 Ridgeline landing page with a dark green hero panel, mountain illustration, and the start of the category grid.",
-          caption: "Claude Opus 5.5 — categories landing page at 1280px."
-        },
-        {
-          src: "assets/tests/ridgeline-deepseek-home.webp",
-          alt: "DeepSeek V4.1 Ridgeline home page with the headline Made for the long way round, a large mountain and tent illustration, and a featured jacket card.",
-          caption: "DeepSeek V4.1 1214 — editorial landing page at 1280px."
-        },
-        {
-          src: "assets/tests/ridgeline-qwen-home.webp",
-          alt: "Qwen4 35B FP8 Ridgeline home page with a dark green hero and mountain-illustration category cards for Jackets, Tops, Pants and Accessories.",
-          caption: "Qwen4 35B FP8 — categories landing page at 1280px."
-        },
-        {
-          src: "assets/tests/ridgeline-claude-cart.webp",
-          alt: "Claude Opus 5.5 Ridgeline cart drawer open over a product page, showing a Summit Shell Jacket in Glacier Blue, size L, quantity 2, and a $378 total.",
-          caption: "Claude Opus 5.5 — cart drawer with color, size, quantity, and running total."
-        },
-        {
-          src: "assets/tests/ridgeline-deepseek-cart.webp",
-          alt: "DeepSeek V4.1 Ridgeline bag drawer showing a Cirque Insulated Jacket in Pine, size L, quantity 2, a free-shipping progress bar, and a $496 total.",
-          caption: "DeepSeek V4.1 1214 — bag drawer with free-shipping progress and item controls."
-        },
-        {
-          src: "assets/tests/ridgeline-qwen-cart.webp",
-          alt: "Qwen4 35B FP8 Ridgeline cart drawer over a brown product page, showing a Summit Down Hoodie in Clay Red, size L, quantity 2, and a $458 total.",
-          caption: "Qwen4 35B FP8 — cart drawer with the selected color, size, and running total."
-        },
-        {
-          src: "assets/tests/ridgeline-minimax-home.webp",
-          alt: "MiniMax M4 Ridgeline landing page with a dark green announcement bar, bold headline Technical layers for the long way home, and a mountain illustration.",
-          caption: "MiniMax M4 — categories landing page at 1280px."
-        },
-        {
-          src: "assets/tests/ridgeline-minimax-cart.webp",
-          alt: "MiniMax M4 Ridgeline cart drawer open over a product page, showing an Alpine Shell Jacket in Pine, size L, quantity 2, a free-shipping progress bar, and a $496 total.",
-          caption: "MiniMax M4 — cart drawer with free-shipping progress and item controls."
         }
       ]
     }
