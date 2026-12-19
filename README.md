@@ -2,7 +2,7 @@
 
 A complete, responsive personal website built with **only HTML, CSS, and vanilla JavaScript**. It has a clean, modern **coding-agent / terminal theme**, a light/dark toggle, a data-driven project grid, a filterable AI-test notebook, and a contact section that works without a backend. Everything is ready to host for free on GitHub Pages.
 
-> **Sample content notice.** Your name (**Lal Saud**), initials (**LS**), title, bio, location (**Kitchener, ON Canada**), portrait, GitHub profile (**github.com/lalusaud**), LinkedIn profile (**linkedin.com/in/lsaud**), YouTube channel (**youtube.com/@AIMadeSoSimple**), displayed contact email (**lalusaud@gmail.com**), email-link alias (**lalusaud+portfolio@gmail.com**), the **Vesper** and **Cutlist** project cards (sourced from their GitHub repositories), and the **Ridgeline** three-model AI test (with screenshots from the actual builds) are set throughout the site. The availability message and `currently` list are still sample content — replace those two profile fields before publishing.
+> **Sample content notice.** Your name (**Lal Saud**), initials (**LS**), title, bio, location (**Kitchener, ON Canada**), portrait, GitHub profile (**github.com/lalusaud**), LinkedIn profile (**linkedin.com/in/lsaud**), YouTube channel (**youtube.com/@AIMadeSoSimple**), displayed contact email (**lalusaud@gmail.com**), email-link alias (**lalusaud+portfolio@gmail.com**), the **Vesper** and **Cutlist** project cards (sourced from their GitHub repositories), and the **Ridgeline** four-model AI test (with screenshots from the actual builds) are set throughout the site. The availability message and `currently` list are still sample content — replace those two profile fields before publishing.
 
 ---
 
@@ -205,7 +205,7 @@ All design tokens are at the top of `styles.css`:
 
 ### 7. Remaining sample content
 
-The **Vesper** and **Cutlist** project cards and the **Ridgeline** three-model AI test are real content sourced from their GitHub repositories and benchmark builds. These profile fields are still samples and should be replaced before publishing:
+The **Vesper** and **Cutlist** project cards and the **Ridgeline** four-model AI test are real content sourced from their GitHub repositories and benchmark builds. These profile fields are still samples and should be replaced before publishing:
 
 - `profile.availability` — the availability pill and terminal status line
 - `profile.currently` — the `cat now.txt` list inside the agent window

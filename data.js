@@ -112,9 +112,9 @@ window.PORTFOLIO = {
       id: "ridgeline-storefront-build",
       name: "Ridgeline: build a working ecommerce store",
       category: "Web development",
-      models: ["Claude Opus 5.5", "DeepSeek V4.1 1214", "Qwen4 35B FP8"],
+      models: ["Claude Opus 5.5", "DeepSeek V4.1 1214", "Qwen4 35B FP8", "MiniMax M4"],
       date: "Dec 2026",
-      description: "One dense prompt, three models. Each was asked to build the same fictional outdoor-apparel storefront using only HTML, CSS, and vanilla JavaScript. I opened every build, ran the purchase flow at desktop and phone widths, and compared what actually shipped.",
+      description: "One dense prompt, four models. Each was asked to build the same fictional outdoor-apparel storefront using only HTML, CSS, and vanilla JavaScript. I opened every build, ran the purchase flow at desktop and phone widths, and compared what actually shipped.",
       prompt: [
         "Build a complete, working ecommerce website as a single-page application (or a small multi-file project) using only HTML, CSS, and vanilla JavaScript — no external frameworks, no build tools, no backend. The site must run by opening the HTML file directly in a browser.",
         "",
@@ -146,7 +146,7 @@ window.PORTFOLIO = {
         "",
         "Deliverable: the full code, with a short note on the file structure and how to run it. State any assumptions you made."
       ].join("\n"),
-      result: "All three models built a complete storefront that loads from file:// with no external requests. Claude Opus 5.5, DeepSeek V4.1 1214, and Qwen4 35B FP8 each passed a 22–23 point browser checklist covering four categories, category filters, both price sorts, color and gallery changes, size/quantity state, a two-product cart with quantity edits and removal, checkout, order confirmation, and cart persistence after reload; key views were also checked at 375px and 1280px.\n\nThe difference was in the craft. Claude and DeepSeek each ship 12 products with garment-shaped, color-aware illustrations; Claude requires a size and validates it, while DeepSeek preselects M, shows four gallery views, and adds a free-shipping meter. Qwen's build is lighter at 10 products and uses color-block mountain artwork that makes color changes clear without depicting the garment; an axe audit also found white-on-orange button contrast at 3.72:1, versus 0 violations on the core views for Claude and DeepSeek. Takeaway: the prompt reliably produces a working store across model sizes, but visual specificity, guardrails, and accessibility polish still separate the results.",
+      result: "All four models built a complete storefront that loads from file:// with no external requests. Claude Opus 5.5, DeepSeek V4.1 1214, Qwen4 35B FP8, and MiniMax M4 each passed a 22–23 point browser checklist covering four categories, category filters, both price sorts, color and gallery changes, size/quantity state, a two-product cart with quantity edits and removal, checkout, order confirmation, and cart persistence after reload; key views were also checked at 375px and 1280px.\n\nThe difference was in the craft. Claude and DeepSeek each ship 12 products with garment-shaped, color-aware illustrations; Claude requires a size and validates it, while DeepSeek preselects M, shows four gallery views, and adds a free-shipping meter. MiniMax M4 also ships 12 products with garment-shaped SVG illustrations and a free-shipping meter, and passed all 23 checks with 0 axe violations. Qwen's build is lighter at 10 products and uses color-block mountain artwork that makes color changes clear without depicting the garment; an axe audit also found white-on-orange button contrast at 3.72:1, versus 0 violations on the core views for the other three. Takeaway: the prompt reliably produces a working store across model sizes, but visual specificity, guardrails, and accessibility polish still separate the results.",
       screenshots: [
         {
           src: "assets/tests/ridgeline-claude-home.webp",
@@ -177,6 +177,16 @@ window.PORTFOLIO = {
           src: "assets/tests/ridgeline-qwen-cart.webp",
           alt: "Qwen4 35B FP8 Ridgeline cart drawer over a brown product page, showing a Summit Down Hoodie in Clay Red, size L, quantity 2, and a $458 total.",
           caption: "Qwen4 35B FP8 — cart drawer with the selected color, size, and running total."
+        },
+        {
+          src: "assets/tests/ridgeline-minimax-home.webp",
+          alt: "MiniMax M4 Ridgeline landing page with a dark green announcement bar, bold headline Technical layers for the long way home, and a mountain illustration.",
+          caption: "MiniMax M4 — categories landing page at 1280px."
+        },
+        {
+          src: "assets/tests/ridgeline-minimax-cart.webp",
+          alt: "MiniMax M4 Ridgeline cart drawer open over a product page, showing an Alpine Shell Jacket in Pine, size L, quantity 2, a free-shipping progress bar, and a $496 total.",
+          caption: "MiniMax M4 — cart drawer with free-shipping progress and item controls."
         }
       ]
     }
