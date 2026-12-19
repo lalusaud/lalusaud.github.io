@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ridgeline — Technical Outdoor Apparel</title>
+  <meta name="description" content="Ridgeline makes weatherproof shells, breathable mid-layers and trail-tested essentials. A front-end demo store.">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#1f3d2f">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231f3d2f'/%3E%3Cpath d='M5 23 12.5 12 17 18.5 21 13.5 27 23' fill='none' stroke='%23f6f3ee' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <div class="announcement" id="announcement">
+    Free shipping over $150 &middot; Lifetime repair guarantee
+  </div>
+
+  <header class="site-header" id="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="#/" aria-label="Ridgeline, home">
+        <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+          <rect width="32" height="32" rx="7" fill="currentColor"/>
+          <path d="M5 23 L12.5 12 L17 18.5 L21 13.5 L27 23" fill="none" stroke="#f6f3ee" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span class="brand__name">Ridgeline</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Main">
+        <a class="site-nav__link" href="#/" data-nav="categories">Categories</a>
+        <a class="site-nav__link" href="#/products" data-nav="products">All Products</a>
+      </nav>
+
+      <button type="button" class="cart-button" id="cart-button" aria-haspopup="dialog" aria-controls="cart-drawer" aria-expanded="false" aria-label="Open cart, 0 items">
+        <svg class="cart-button__icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+          <path d="M5.5 8.5h13l-1 11.5h-11z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+          <path d="M9 8.5V6.5a3 3 0 0 1 6 0v2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+        <span class="cart-button__label">Cart</span>
+        <span class="cart-button__count" id="cart-count" aria-hidden="true">0</span>
+      </button>
+    </div>
+  </header>
+
+  <div class="breadcrumb-bar" id="breadcrumb-bar">
+    <div class="container breadcrumb-bar__inner">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <ol class="breadcrumb__list" id="breadcrumb"></ol>
+      </nav>
+      <a class="back-link" id="back-link" href="#/" hidden>
+        <svg class="icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+          <path d="M13 8H3M7 4 3 8l4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span id="back-link-label">Back</span>
+      </a>
+    </div>
+  </div>
+
+  <main id="main" tabindex="-1">
+
+    <!-- ============================ Categories (home) ============================ -->
+    <section class="view" id="view-categories" aria-labelledby="hero-title">
+      <div class="hero">
+        <div class="container hero__inner">
+          <div class="hero__content">
+            <p class="kicker">Winter 2026 Collection</p>
+            <h1 class="hero__title" id="hero-title">Technical layers for the long way home.</h1>
+            <p class="hero__lead">Ridgeline makes weatherproof shells, breathable mid-layers and trail-tested essentials in small runs. Every piece is built to be worn hard, packed often and repaired, not replaced.</p>
+            <div class="hero__actions">
+              <a class="btn btn--primary" href="#/products">Shop all products</a>
+              <button class="btn btn--secondary" type="button" data-action="scroll-to" data-target="categories">Browse categories</button>
+            </div>
+          </div>
+          <div class="hero__art">
+            <svg viewBox="0 0 600 480" aria-hidden="true" focusable="false">
+              <defs>
+                <linearGradient id="hero-sky" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0" stop-color="#f4dcc2"/>
+                  <stop offset="1" stop-color="#f9f1e4"/>
+                </linearGradient>
+              </defs>
+              <rect width="600" height="480" fill="url(#hero-sky)"/>
+              <circle cx="432" cy="150" r="78" fill="#e8a57f" opacity=".28"/>
+              <circle cx="432" cy="150" r="50" fill="#d9683a"/>
+              <path d="M0 300 L70 250 L130 285 L210 205 L290 270 L350 235 L430 290 L510 225 L600 280 V480 H0 Z" fill="#c5cfc2"/>
+              <path d="M0 350 L90 300 L170 340 L260 270 L340 330 L420 295 L500 345 L600 300 V480 H0 Z" fill="#93ab97"/>
+              <path d="M0 410 L110 360 L200 400 L300 340 L400 395 L480 365 L600 410 V480 H0 Z" fill="#4d7862"/>
+              <path d="M0 450 L140 420 L260 455 L380 425 L520 455 L600 440 V480 H0 Z" fill="#1f3d2f"/>
+            </svg>
+          </div>
+        </div>
+      </div>
+
+      <div class="container section" id="categories">
+        <header class="section-head">
+          <h2 class="section-title">Shop by category</h2>
+          <p class="section-lead">Four categories, twelve pieces, one kit for the whole season.</p>
+        </header>
+        <div class="category-grid" id="category-grid"></div>
+
+        <ul class="promises">
+          <li class="promise">
+            <span class="promise__icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M3 7h11v10H3zM14 10h4l3 3v4h-7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="7.5" cy="17.5" r="1.8" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.5" cy="17.5" r="1.8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+            </span>
+            <div>
+              <p class="promise__title">Free shipping over $150</p>
+              <p class="promise__text">On every order, with no membership required.</p>
+            </div>
+          </li>
+          <li class="promise">
+            <span class="promise__icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M14.5 5.5a4 4 0 0 0-5.6 5.2L4 15.6V20h4.4l4.9-4.9a4 4 0 0 0 5.2-5.6l-2.6 2.6-2.4-.6-.6-2.4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>
+            </span>
+            <div>
+              <p class="promise__title">Lifetime repair guarantee</p>
+              <p class="promise__text">Send it back and we will mend it, free of charge.</p>
+            </div>
+          </li>
+          <li class="promise">
+            <span class="promise__icon" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M12 21c-4.5 0-8-3.2-8-7.6C4 8 9 4.5 19 3c0 10-2.5 18-7 18z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M5 19c2-4 5-7 9-9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+            </span>
+            <div>
+              <p class="promise__title">Recycled materials</p>
+              <p class="promise__text">Recycled nylon and polyester, plus responsibly sourced down and wool.</p>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================================ Products ================================ -->
+    <section class="view" id="view-products" aria-labelledby="products-title" hidden>
+      <div class="container">
+        <header class="page-head">
+          <p class="kicker">Collection</p>
+          <h1 class="page-title" id="products-title">All products</h1>
+          <p class="page-lead" id="products-description"></p>
+        </header>
+
+        <div class="toolbar">
+          <nav class="filter" id="product-filters" aria-label="Filter by category"></nav>
+          <div class="sort">
+            <label for="sort-select">Sort by</label>
+            <select class="select" id="sort-select">
+              <option value="featured">Featured</option>
+              <option value="price-asc">Price: low to high</option>
+              <option value="price-desc">Price: high to low</option>
+            </select>
+          </div>
+        </div>
+
+        <p class="result-count" id="products-count" aria-live="polite"></p>
+        <div class="product-grid" id="product-grid"></div>
+      </div>
+    </section>
+
+    <!-- ============================= Product detail ============================= -->
+    <section class="view view-product" id="view-product" aria-labelledby="product-title" hidden>
+      <div class="container" id="product-detail"></div>
+    </section>
+
+    <!-- =========================== Order confirmation =========================== -->
+    <section class="view" id="view-confirmation" aria-labelledby="confirmation-title" hidden>
+      <div class="container" id="order-confirmation"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="site-footer">
+    <div class="container site-footer__inner">
+      <div class="site-footer__brand">
+        <a class="brand brand--light" href="#/" aria-label="Ridgeline, home">
+          <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+            <rect width="32" height="32" rx="7" fill="currentColor"/>
+            <path d="M5 23 L12.5 12 L17 18.5 L21 13.5 L27 23" fill="none" stroke="#1f3d2f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+          <span class="brand__name">Ridgeline</span>
+        </a>
+        <p>Technical outdoor apparel designed in small runs. Built to be worn hard, packed often and repaired, not replaced.</p>
+      </div>
+      <nav class="site-footer__nav" aria-label="Footer">
+        <h2 class="site-footer__heading">Shop</h2>
+        <ul>
+          <li><a href="#/products">All products</a></li>
+          <li><a href="#/products?category=jackets">Jackets</a></li>
+          <li><a href="#/products?category=tops">Tops</a></li>
+          <li><a href="#/products?category=pants">Pants</a></li>
+          <li><a href="#/products?category=accessories">Accessories</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container site-footer__legal">
+      <p>Ridgeline is a fictional brand created as a front-end demo. No real orders are placed and no payments are taken.</p>
+    </div>
+  </footer>
+
+  <!-- ================================== Cart ================================== -->
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="cart-drawer" id="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-title" hidden>
+    <div class="cart-drawer__header">
+      <h2 class="cart-drawer__title" id="cart-title">Your cart</h2>
+      <button type="button" class="icon-button" id="cart-close" aria-label="Close cart">
+        <svg class="icon" viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+          <path d="M3.5 3.5l9 9M12.5 3.5l-9 9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+        </svg>
+      </button>
+    </div>
+    <div class="cart-drawer__body" id="cart-body"></div>
+    <div class="cart-drawer__footer" id="cart-footer">
+      <dl class="cart-summary">
+        <div class="cart-summary__row"><dt>Subtotal</dt> <dd id="cart-subtotal">$0.00</dd></div>
+        <div class="cart-summary__row"><dt>Shipping</dt> <dd id="cart-shipping">$0.00</dd></div>
+        <div class="cart-summary__row cart-summary__row--total"><dt>Total</dt> <dd id="cart-total">$0.00</dd></div>
+      </dl>
+      <button type="button" class="btn btn--primary btn--block" id="checkout-button" data-action="checkout">Checkout</button>
+      <p class="cart-drawer__note">This is a demo store. Checkout places a fake order and no payment is taken.</p>
+    </div>
+  </aside>
+
+  <div class="sr-only" id="live-region" aria-live="polite" aria-atomic="true"></div>
+
+  <noscript>
+    <p class="noscript">Ridgeline needs JavaScript to show products and manage your cart. Please enable JavaScript and reload the page.</p>
+  </noscript>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
