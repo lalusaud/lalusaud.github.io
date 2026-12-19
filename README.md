@@ -48,7 +48,7 @@ portfolio/
         └── ridgeline-qwen-cart.webp
 ```
 
-`assets/projects/vesper-main.webp` and `assets/projects/cutlist-dashboard.webp` are screenshots from their respective repositories, optimized for the project cards. The six files in `assets/tests/` are 1280×800 WebP screenshots captured from the three model builds in the first AI test (landing page and cart drawer for each model).
+`assets/projects/vesper-main.webp` and `assets/projects/cutlist-dashboard.webp` are screenshots from their respective repositories, optimized for the project cards. The files in `assets/experiments/` are organized by test — each test gets its own subfolder (e.g., `ridgeline-storefront-build/`). The current test has three 2×2 comparison grids (landing, products, cart) captured at 1280px from all four model builds.
 
 ---
 
@@ -150,7 +150,7 @@ Copy one object inside the `tests` array in `data.js`. Use `models` for one or m
   result: "What happened, what surprised you, and what you'd test next.",
   screenshots: [
     {
-      src: "assets/tests/my-screenshot.png",
+      src: "assets/experiments/my-test/my-screenshot.png",
       alt: "Describe what the screenshot shows, including the result.",
       caption: "Short caption shown below the thumbnail."
     }

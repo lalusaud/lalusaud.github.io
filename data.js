@@ -104,7 +104,7 @@ window.PORTFOLIO = {
    * Long prompts (over 700 characters or 12 lines) collapse behind a native
    * "Show full prompt" control. Every model in "models" becomes a filter chip.
    *
-   * Screenshot object: { src: "assets/tests/my-image.webp", alt: "…", caption: "…" }
+   * Screenshot object: { src: "assets/experiments/my-test/my-image.webp", alt: "…", caption: "…" }
    * A good alt text describes what the screenshot shows or proves.
    * ---------------------------------------------------------------------- */
   tests: [
@@ -155,17 +155,17 @@ window.PORTFOLIO = {
       ],
       screenshots: [
         {
-          src: "assets/tests/ridgeline-landing-compare.webp",
+          src: "assets/experiments/ridgeline-storefront-build/ridgeline-landing-compare.webp",
           alt: "2x2 grid comparing the landing pages of all four Ridgeline builds: Claude Opus 5.5 (top-left), DeepSeek V4.1 1214 (top-right), Qwen4 35B FP8 (bottom-left), and MiniMax M4 (bottom-right).",
           caption: "Landing pages side by side — all four models at 1280px."
         },
         {
-          src: "assets/tests/ridgeline-products-compare.webp",
+          src: "assets/experiments/ridgeline-storefront-build/ridgeline-products-compare.webp",
           alt: "2x2 grid comparing the products pages of all four Ridgeline builds: Claude Opus 5.5 (top-left), DeepSeek V4.1 1214 (top-right), Qwen4 35B FP8 (bottom-left), and MiniMax M4 (bottom-right).",
           caption: "Products pages side by side — all four models at 1280px."
         },
         {
-          src: "assets/tests/ridgeline-cart-compare.webp",
+          src: "assets/experiments/ridgeline-storefront-build/ridgeline-cart-compare.webp",
           alt: "2x2 grid comparing the cart drawers of all four Ridgeline builds: Claude Opus 5.5 (top-left), DeepSeek V4.1 1214 (top-right), Qwen4 35B FP8 (bottom-left), and MiniMax M4 (bottom-right).",
           caption: "Cart drawers side by side — all four models at 1280px."
         }
