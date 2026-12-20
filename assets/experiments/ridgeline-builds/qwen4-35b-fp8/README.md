@@ -1,45 +1,77 @@
-# Ridgeline — demo outdoor apparel store
+# Ridgeline — demo outdoor apparel storefront
 
-A fully client-side single-page application. No frameworks, no build tools,
-no backend, no network requests — every image is an inline SVG generated in
-JavaScript.
+A complete single-page ecommerce site built with **only HTML, CSS, and vanilla
+JavaScript** — no frameworks, no build tools, no backend. All product imagery
+is generated as inline SVG data URIs, so the site is fully self-contained and
+works offline.
 
 ## How to run
 
 Open `index.html` in any modern browser (double-click it, or drag it into a
-window). That's it. The cart persists in `localStorage`, so refreshing the
-page keeps your items.
+browser window). No server required — everything runs from `file://`.
 
 ## File structure
 
 ```
 ridgeline/
-├── index.html      App shell: header, main view container, cart drawer, footer
+├── index.html        App shell: header, <main> view container, cart drawer,
+│                     footer, live region. Loads the two scripts below.
 ├── css/
-│   └── styles.css  All styling (palette, layout, responsive rules, focus states)
+│   └── styles.css    All styling: palette, layout, responsive rules
+│                     (375px → 1280px+), focus states, reduced-motion support.
 └── js/
-    ├── data.js     Hardcoded categories/products + SVG placeholder image generators
-    └── app.js      Hash router, view rendering, cart logic, localStorage, events
+    ├── data.js       Catalog data (4 categories, 11 products) + the SVG
+    │                 placeholder generator. Each product color gets its own
+    │                 generated image (tinted gradient, ridge motifs, and a
+    │                 category-specific garment silhouette).
+    └── app.js        Hash router (#/categories, #/products, #/product/:id,
+                      #/order/:number), view rendering, cart drawer, checkout,
+                      and localStorage persistence.
 ```
 
-## How it works
+## Features
 
-- **Routing** is hash-based (`#/`, `#/products?cat=jackets`, `#/product/<id>`,
-  `#/confirmation`), so navigation never reloads the page and the back button
-  works.
-- **Views** are rendered as HTML strings into `<main>`; all interactions are
-  handled by a single delegated click/change listener using `data-action`
-  attributes.
-- **Product images** are SVG data URIs tinted per color with three visual
-  variants, so choosing a color visibly changes the main image and thumbnails.
-- **Cart** lives in a `localStorage` key (`ridgeline-cart`) as
-  `{productId, colorName, size, qty}` entries; the drawer supports quantity
-  changes and removal, and checkout writes a fake order
-  (`ridgeline-last-order`) and clears the cart.
+- **Categories page** — hero + grid of 4 categories (Jackets, Tops, Pants,
+  Accessories); each card links to the filtered products page.
+- **Products page** — breadcrumb, category filter chips, sort control
+  (featured / price low→high / price high→low), grid of product cards with
+  image, name, price, and one-line description.
+- **Product detail** — large image + thumbnail gallery (one thumbnail per
+  color), color swatches (3 per product) that visibly swap the main image,
+  size selector (S/M/L/XL), quantity stepper, Add to Cart, real product copy.
+- **Cart drawer** — slide-in dialog with item image, name, color, size,
+  quantity steppers, remove, line prices, subtotal/shipping/total, and
+  Checkout. Focus is trapped while open; Esc and the backdrop close it.
+- **Checkout** — generates an order number (e.g. `RG-482913`), stores the
+  order, clears the cart, and shows a confirmation page with the item summary
+  and a Continue Shopping button.
+- **Persistence** — the cart survives refreshes via `localStorage`
+  (`ridgeline.cart.v1`); the last order survives too (`ridgeline.lastOrder.v1`),
+  so the confirmation page still renders after a refresh.
 
-## Notes / assumptions
+## Accessibility
 
-- Fictional store: checkout simulates an order (no payment, no shipping).
-- All products offer sizes S–XL and three colors each.
-- Works from `file://`; if a browser blocks `localStorage` for local files,
-  the cart still works for the session (in-memory fallback).
+- Semantic landmarks (`header`, `nav`, `main`, `footer`, `aside[role=dialog]`),
+  breadcrumbs with `aria-current`, `fieldset`/`legend` option groups,
+  `aria-pressed` on swatches/sizes/thumbnails, `aria-live` status announcements
+  for cart changes, alt text on every meaningful image, visible `:focus-visible`
+  rings, a skip-to-content control, and `prefers-reduced-motion` support.
+
+## Assumptions
+
+1. **Sizes on every product.** The spec asks for an S/M/L/XL selector on the
+   detail page, so all products — including accessories — offer S–XL.
+2. **Placeholder art is generated, not fetched.** Images are inline SVG data
+   URIs built in `data.js` so the site works with no network access. Each color
+   variant produces a clearly distinct image (different gradient tints and
+   silhouette tones).
+3. **Cart identity = product + color + size.** Adding the same combination
+   again merges quantities (capped at 99). Decreasing to zero removes the item.
+4. **Free shipping, fake payment.** Checkout never contacts anything; it just
+   writes an order to `localStorage` and shows the confirmation view.
+5. **Hash-based routing** (`#/...`) is used so navigation works from `file://`
+   with no server and the browser back/forward buttons behave sensibly.
+6. **Modern evergreen browsers** (Chrome, Edge, Firefox, Safari) are assumed —
+   the code uses `URLSearchParams`, `Element.closest`, `dataset`, and the
+   `inert` attribute. If `localStorage` is blocked (e.g. strict privacy mode),
+   the app still works but the cart won't persist.
